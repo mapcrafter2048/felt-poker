@@ -1,0 +1,7 @@
+# Local credentials, workspace tooling, and test data
+.env*
+.felt/
+.agents/
+.aws/
+.codex/
+*.tsbuildinfo

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.felt/
+.env*
+!.env.example
+.vercel/
+.agents/
+.aws/
+.codex/
+next-env.d.ts
+*.tsbuildinfo
